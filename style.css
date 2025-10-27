@@ -1,0 +1,107 @@
+/* ======== Global Styles ======== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fffaf3;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* ======== Header ======== */
+h1 {
+    text-align: center;
+    color: #b22222;
+    margin-top: 30px;
+    font-size: 2.8em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* ======== Image ======== */
+img {
+    display: block;
+    margin: 20px auto;
+    width: 80%;
+    max-width: 600px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* ======== Paragraphs ======== */
+p {
+    text-align: center;
+    font-size: 1.1em;
+    color: #555;
+}
+
+/* ======== Section Headings ======== */
+h2, h3 {
+    text-align: center;
+    color: #8b0000;
+    margin-top: 40px;
+    text-transform: uppercase;
+}
+
+/* ======== Menu Lists ======== */
+ul {
+    list-style-type: none;
+    padding: 0;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+li {
+    background-color: #fff;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* ======== Menu Item Titles ======== */
+h4 {
+    margin-bottom: 10px;
+    color: #b22222;
+    font-size: 1.3em;
+}
+
+/* ======== Prices ======== */
+li p:last-child {
+    font-weight: bold;
+    color: #2e8b57;
+    margin-top: 5px;
+}
+
+/* ======== Footer ======== */
+footer {
+    background-color: #b22222;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px;
+    font-size: 0.95em;
+    border-top: 3px solid #8b0000;
+}
+
+/* ======== Responsive Design ======== */
+@media (max-width: 768px) {
+    body {
+        font-size: 0.95em;
+    }
+
+    img {
+        width: 90%;
+    }
+
+    li {
+        padding: 15px;
+    }
+}
+
